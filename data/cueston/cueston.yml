@@ -1,0 +1,11 @@
+name: "Cueston"
+description: "Cueston's AI sales agent gives every website visitor a live demo of the real SaaS product, asks qualifying questions and sends qualified leads to Slack or a webhook. The same platform runs an in-app product agent and product tours, tooltips and onboarding checklists. Free plan; sales agent from $299/month."
+source_url: "https://cueston.com/"
+category: "AI SDRs"
+tags:
+  - "ai-powered"
+  - "freemium"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/cueston.com.ico"
+markdown: "## Pricing\n\nFreemium. Free plan; paid plans from $39/month billed yearly ($49 monthly); AI sales agent from $299/month. Unlimited team seats on every plan.\n\n## Links\n\n- Website: <https://cueston.com/>\n- Pricing: <https://cueston.com/pricing>\n- Docs: <https://cueston.com/docs>\n"
+updated_at: "2026-12-12 00:00"
