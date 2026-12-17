@@ -1,0 +1,11 @@
+name: "Leadsets"
+description: "Leadsets is a B2B contact data API and remote MCP server for AI agents. It offers people and company search, enrichment and email verification, and returns match reasons, a verification status and a checked_at date with each record. Flat monthly pricing from $29/mo, with a free plan."
+source_url: "https://www.leadsets.ai"
+category: "Prospecting & Enrichment"
+tags:
+  - "ai-powered"
+  - "api"
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/leadsets.ai.ico"
+markdown: "## Pricing\n\nFreemium. Lifetime free plan with 1,000 free enrichments plus 100 free search records, no card. Flat monthly plans: Solo $29/mo, Pro $99/mo, Team $399/mo, Max $999/mo.\n\n## Links\n\n- Website: <https://www.leadsets.ai>\n- Pricing: <https://www.leadsets.ai/pricing>\n- MCP server: <https://mcp.leadsets.ai>\n- Docs: <https://www.leadsets.ai/docs>\n"
+updated_at: "2026-12-17 19:00"
