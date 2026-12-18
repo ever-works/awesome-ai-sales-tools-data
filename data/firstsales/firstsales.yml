@@ -1,0 +1,11 @@
+name: "FirstSales"
+description: "AI SDR for cold email that finds and verifies leads, drafts one email per prospect for human review, then sends and follows up. Includes an API, CLI and MCP server."
+source_url: "https://firstsales.io/"
+category: "AI SDRs"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/firstsales.io.ico"
+markdown: "## Pricing\n\nPaid, from $29 per month.\n\n## Links\n\n- Website: <https://firstsales.io/>\n- Pricing: <https://firstsales.io/pricing>\n- Developer docs: <https://developer.firstsales.io>\n"
+updated_at: "2026-12-19 01:00"
