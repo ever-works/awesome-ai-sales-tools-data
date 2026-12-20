@@ -1,0 +1,11 @@
+name: "FirstSales"
+description: "AI SDR for cold email that finds and verifies leads, writes one email per prospect, then sends and follows up; drafts can be approved before they go out. Includes an API, CLI and MCP server."
+source_url: "https://firstsales.io/"
+category: "AI SDRs"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/firstsales.io.ico"
+markdown: "## Pricing\n\nPaid, with credits per action: a manual email costs 1 credit, an AI email 2 or 8, finding a lead 15 and deep enrichment 35. Starter $29/mo (4,000 credits), Growth $79/mo (12,000), Pro $149/mo (30,000), Business $499/mo (175,000), Enterprise on request; yearly billing costs about 20% less. A 3-day trial costs $1.\n\n## Links\n\n- Website: <https://firstsales.io/>\n- Pricing: <https://firstsales.io/pricing>\n- Developer docs: <https://developer.firstsales.io>\n"
+updated_at: "2026-12-20 17:40"
