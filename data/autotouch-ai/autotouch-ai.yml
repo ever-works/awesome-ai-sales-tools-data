@@ -1,0 +1,11 @@
+name: "Autotouch AI"
+description: "Sales engagement platform where AI agents research prospects, find work emails and mobile numbers through a 5-provider waterfall, and draft outreach. Sequences combine email, calls and LinkedIn, and the user chooses which steps send on their own and which wait for approval. Includes a parallel dialer for up to six lines, a unified inbox and a hosted MCP server."
+source_url: "https://www.autotouch.ai/"
+category: "AI SDRs"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/autotouch.ai.ico"
+markdown: "## Pricing\n\nPaid, with 50 free credits to try it and an interactive demo. Starter is $299 a month (1 seat, 5,000 credits), Growth starts at $599 a month (2 seats, 12,000 credits), and Enterprise is custom. The Attio and HubSpot integrations are an add-on on Growth and included in Enterprise.\n\n## Links\n\n- Website: <https://www.autotouch.ai/>\n- Pricing: <https://www.autotouch.ai/pricing>\n- Documentation: <https://www.autotouch.ai/docs>\n- Parallel dialer: <https://www.autotouch.ai/product/parallel-dialer>\n- MCP server documentation: <https://github.com/Autotouch-AI/autotouch-mcp>\n"
+updated_at: "2026-12-24 08:50"
