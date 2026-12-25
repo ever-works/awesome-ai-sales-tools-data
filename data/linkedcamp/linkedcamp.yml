@@ -1,0 +1,11 @@
+name: "LinkedCamp"
+description: "LinkedCamp is a LinkedIn and email outreach platform with multi-step campaign sequences, a unified inbox, lead management and analytics. Its hosted MCP server lets AI assistants build campaigns, triage replies and pull reports. Paid subscription."
+source_url: "https://www.linkedcamp.com"
+category: "AI Email Outreach"
+tags:
+  - "ai-powered"
+  - "paid"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/linkedcamp.com.ico"
+markdown: "## Pricing\n\nPaid. Plans start at $79/mo; there is no free plan. API and MCP access need the Pro or Agency plan.\n\n## Links\n\n- Website: <https://www.linkedcamp.com>\n- Pricing: <https://www.linkedcamp.com/pricing>\n- MCP server: <https://www.linkedcamp.com/mcp>\n- Docs: <https://docs.linkedcamp.com>\n"
+updated_at: "2026-12-25 08:40"
