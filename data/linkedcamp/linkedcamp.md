@@ -1,6 +1,10 @@
 ## Pricing
 
-Paid. Plans start at $79/mo; there is no free plan. API and MCP access need the Pro or Agency plan.
+Paid, with a 14-day free trial on Pro. Pro is $79 a month, Agency is $99 a month plus client accounts from $69, and bundles for agencies start at $499 a month. There is no free plan.
+
+## Good to know
+
+LinkedCamp is not affiliated with LinkedIn. Its terms make users responsible for following LinkedIn's User Agreement and say that automation is used at their own risk, account bans included.
 
 ## Links
 
