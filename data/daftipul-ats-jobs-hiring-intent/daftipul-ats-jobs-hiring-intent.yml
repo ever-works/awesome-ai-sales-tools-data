@@ -1,0 +1,10 @@
+name: "DafTipul ATS Jobs & Hiring Intent"
+description: "Hiring-intent data API that collects live job postings from public Greenhouse, Lever, Ashby, Workable, SmartRecruiters and Recruitee boards. Sales teams can use new openings as hiring-intent signals for account prioritization."
+source_url: "https://apify.com/daftipul_studio/multi-ats-career-jobs-hiring-intent"
+category: "Prospecting & Enrichment"
+tags:
+  - "paid"
+  - "api"
+icon_url: "https://apify-image-uploads-prod.s3.us-east-1.amazonaws.com/j0F8aZCP21T3CpPqm-actor-dWPFE3PFUjgYs5EV4-SfSqI5jblS-actor3-ats-jobs.png"
+markdown: "## Overview\n\n[DafTipul ATS Jobs & Hiring Intent](https://apify.com/daftipul_studio/multi-ats-career-jobs-hiring-intent) collects live job postings from public Greenhouse, Lever, Ashby, Workable, SmartRecruiters and Recruitee boards. Sales teams can use new openings as hiring-intent signals for account prioritization.\n\n## Features\n\n- Deduplicated postings with title, company, location, remote type, seniority and posting date\n- Salary ranges when the employer publishes them\n- Hiring-intent category for each posting\n- Optional recency filter, plus access through the Apify API, remote MCP and importable n8n workflows\n\n## Pricing\n\nPay per result: $2.00 per 1,000 extracted jobs, with no start fee. Dead domains and empty boards are not charged.\n\n## Links\n\n- Run on Apify: <https://apify.com/daftipul_studio/multi-ats-career-jobs-hiring-intent>\n- Documentation, MCP setup and n8n workflows: <https://github.com/omeir831/appify-gtm>\n\nThe tool is hosted on Apify and requires an Apify account.\n"
+updated_at: "2026-12-29 21:30"
