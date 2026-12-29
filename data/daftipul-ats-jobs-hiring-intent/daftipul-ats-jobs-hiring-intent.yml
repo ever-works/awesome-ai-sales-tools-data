@@ -1,5 +1,5 @@
 name: "DafTipul ATS Jobs & Hiring Intent"
-description: "Hiring-intent data API that collects live job postings from public Greenhouse, Lever, Ashby, Workable, SmartRecruiters and Recruitee boards. Sales teams can use new openings as hiring-intent signals for account prioritization."
+description: "Hiring-intent data API that collects live job postings from public Greenhouse, Lever, Ashby, Workable, SmartRecruiters and Recruitee boards. Runs on Apify with MCP and n8n access. Pay per result."
 source_url: "https://apify.com/daftipul_studio/multi-ats-career-jobs-hiring-intent"
 category: "Prospecting & Enrichment"
 tags:
